@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-labelledby="christmas-tree-title">
+  <title id="christmas-tree-title">金星与暖灯圣诞树</title>
+  <defs>
+    <path id="tree-base-outline" d="M403 451C469 549 574 654 718 727C697 734 679 732 661 730C681 753 708 773 737 785C713 791 682 788 652 780C660 795 675 804 687 810C653 817 620 809 585 796C586 806 591 817 598 824C566 826 532 817 505 805C503 814 505 822 500 830C465 824 433 815 401 801C382 813 365 824 344 829C345 820 341 813 336 806C308 817 267 826 236 823C244 816 248 807 249 799C219 810 183 817 145 811C159 803 168 791 174 781C141 794 98 797 63 789C90 776 116 754 137 731C116 737 92 737 75 733C211 662 328 550 403 451Z"/>
+    <clipPath id="tree-base-clip"><use href="#tree-base-outline"/></clipPath>
+    <linearGradient id="tree-base-green" x1="9%" y1="13%" x2="85%" y2="92%">
+      <stop stop-color="#2D684B"/><stop offset=".52" stop-color="#184E3B"/><stop offset="1" stop-color="#10392E"/>
+    </linearGradient>
+    <path id="tree-low-outline" d="M400 371C456 465 547 546 654 606C637 610 622 608 602 603C625 631 658 651 685 664C660 671 631 667 606 659C611 673 622 684 636 692C600 696 571 687 543 676C546 689 550 696 560 702C521 705 493 693 470 684C469 694 469 701 466 707C442 703 414 696 394 686C374 694 354 702 329 706C331 698 325 694 320 686C296 697 270 706 240 704C246 693 249 687 250 680C222 689 186 700 158 696C169 686 179 673 181 663C154 675 132 676 111 672C141 653 162 634 176 611C163 617 146 619 131 616C238 559 336 464 400 371Z"/>
+    <clipPath id="tree-low-clip"><use href="#tree-low-outline"/></clipPath>
+    <linearGradient id="tree-low-green" x1="9%" y1="13%" x2="85%" y2="92%">
+      <stop stop-color="#397957"/><stop offset=".52" stop-color="#235C45"/><stop offset="1" stop-color="#164436"/>
+    </linearGradient>
+    <path id="tree-middle-outline" d="M402 276C452 357 507 419 603 476C589 482 574 478 559 474C579 500 605 516 636 531C614 537 588 532 567 527C574 539 584 548 596 555C572 559 544 552 521 542C525 557 533 566 543 571C514 575 487 562 461 554C461 564 462 576 456 582C434 580 414 573 396 565C376 574 354 582 335 582C336 570 330 564 328 559C301 570 274 580 252 576C260 567 262 558 263 550C241 558 210 568 190 565C201 554 214 543 218 531C196 541 166 545 147 541C177 522 199 502 212 482C198 486 185 486 171 484C267 433 343 351 402 276Z"/>
+    <clipPath id="tree-middle-clip"><use href="#tree-middle-outline"/></clipPath>
+    <linearGradient id="tree-middle-green" x1="9%" y1="13%" x2="85%" y2="92%">
+      <stop stop-color="#458363"/><stop offset=".52" stop-color="#286C50"/><stop offset="1" stop-color="#19503E"/>
+    </linearGradient>
+    <path id="tree-high-outline" d="M400 190C441 258 487 323 561 366C548 370 535 369 523 365C539 390 557 408 582 422C564 426 545 421 531 416C535 429 541 436 553 444C529 446 509 440 491 432C493 444 500 454 505 460C478 461 455 452 438 445C438 452 434 456 430 460C415 458 404 453 392 448C379 454 364 459 350 462C348 454 345 448 340 444C325 451 305 459 282 459C287 451 290 444 290 436C273 444 252 450 233 449C248 438 257 428 260 416C241 423 221 427 208 423C232 406 252 386 264 367C254 370 244 370 234 370C311 323 361 264 400 190Z"/>
+    <clipPath id="tree-high-clip"><use href="#tree-high-outline"/></clipPath>
+    <linearGradient id="tree-high-green" x1="9%" y1="13%" x2="85%" y2="92%">
+      <stop stop-color="#4D8B64"/><stop offset=".52" stop-color="#337556"/><stop offset="1" stop-color="#23563F"/>
+    </linearGradient>
+    <path id="tree-crown-outline" d="M399 102C420 153 447 188 486 219C477 222 470 221 462 218C475 244 492 263 514 277C504 280 492 279 481 274C486 290 496 301 509 310C490 312 475 308 461 302C465 314 470 319 476 323C461 326 446 321 432 316C430 324 427 327 423 329C413 326 401 320 394 316C385 322 375 327 362 330C361 324 358 319 354 316C343 322 330 327 316 327C321 320 324 313 323 308C310 314 294 318 280 316C295 304 304 293 309 280C299 284 286 285 275 282C297 268 317 247 330 221C322 224 314 224 306 222C347 192 377 151 399 102Z"/>
+    <clipPath id="tree-crown-clip"><use href="#tree-crown-outline"/></clipPath>
+    <linearGradient id="tree-crown-green" x1="9%" y1="13%" x2="85%" y2="92%">
+      <stop stop-color="#5D926C"/><stop offset=".52" stop-color="#3F805B"/><stop offset="1" stop-color="#2A6149"/>
+    </linearGradient>
+    <linearGradient id="tree-facet-light" x1="3%" y1="65%" x2="90%" y2="58%">
+      <stop stop-color="#7AB48B" stop-opacity=".37"/><stop offset="1" stop-color="#D1DF9C" stop-opacity=".025"/>
+    </linearGradient>
+    <linearGradient id="tree-facet-shadow" x1="12%" y1="27%" x2="100%" y2="83%">
+      <stop stop-color="#123A37" stop-opacity=".06"/><stop offset="1" stop-color="#0D2E2C" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="tree-rim" x1="15%" y1="86%" x2="96%" y2="31%">
+      <stop stop-color="#08271F" stop-opacity=".17"/><stop offset=".76" stop-color="#133A2C" stop-opacity=".06"/><stop offset="1" stop-color="#DCE4B4" stop-opacity=".23"/>
+    </linearGradient>
+    <linearGradient id="tree-bark" x1="0%" y1="50%" x2="100%" y2="57%">
+      <stop stop-color="#4E2B24"/><stop offset=".35" stop-color="#885642"/><stop offset=".56" stop-color="#734430"/><stop offset="1" stop-color="#3C2723"/>
+    </linearGradient>
+    <linearGradient id="tree-wire">
+      <stop stop-color="#BE9757" stop-opacity=".63"/><stop offset=".37" stop-color="#EDCF8A" stop-opacity=".87"/><stop offset="1" stop-color="#BE8F4A" stop-opacity=".64"/>
+    </linearGradient>
+    <radialGradient id="tree-glow">
+      <stop stop-color="#FFF0B9" stop-opacity=".58"/><stop offset=".4" stop-color="#FFD381" stop-opacity=".26"/><stop offset="1" stop-color="#FFD381" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tree-ruby-glaze" cx="31%" cy="23%" r="79%">
+      <stop stop-color="#FFAB88"/><stop offset=".3" stop-color="#E56961"/><stop offset=".68" stop-color="#AF363E"/><stop offset="1" stop-color="#6F2634"/>
+    </radialGradient>
+    <radialGradient id="tree-gold-glaze" cx="31%" cy="26%" r="84%">
+      <stop stop-color="#FFF6CD"/><stop offset=".32" stop-color="#F3D477"/><stop offset=".7" stop-color="#CE9946"/><stop offset="1" stop-color="#8B5931"/>
+    </radialGradient>
+    <radialGradient id="tree-pearl-glaze" cx="33%" cy="28%" r="81%">
+      <stop stop-color="#FFFCEF"/><stop offset=".42" stop-color="#EEE1BB"/><stop offset=".77" stop-color="#CCB581"/><stop offset="1" stop-color="#9A8053"/>
+    </radialGradient>
+    <linearGradient id="tree-star-metal" x1="12%" y1="4%" x2="86%" y2="94%">
+      <stop stop-color="#FFF7CD"/><stop offset=".39" stop-color="#F5D987"/><stop offset=".75" stop-color="#D7A74D"/><stop offset="1" stop-color="#A66B2E"/>
+    </linearGradient>
+    <path id="tree-sprig-fork" d="M0 0Q16 7 37 12M8 4l7-12m3 15 12-10m-8 11 7 11m3-8 13-6"/>
+    <path id="tree-sprig-fine" d="M0 0Q23 1 49 14M12 2l12-11m-7 14 11 12m1-9 14-6m-7 8 10 10"/>
+    <g id="tree-bulb">
+      <circle cy="4.4" r="10.5" fill="url(#tree-glow)"/>
+      <path d="M-2 .15H2V2H-2Z" fill="#8A7044"/>
+      <path d="M-2.5 3C-2.5 1 2.5 1 2.5 3V4.2C2.5 6.2 1.25 7.1 0 7.1S-2.5 6.2-2.5 4.2Z" fill="#FFD582"/>
+      <ellipse cx="-.6" cy="3.7" rx="1.5" ry="2.05" fill="#FFF8D7"/>
+    </g>
+    <g id="tree-cap">
+      <path d="M0 -18.5V-29" stroke="#D7BD79" stroke-opacity=".63" stroke-width="1" stroke-linecap="round"/>
+      <circle cy="-17.5" r="2.8" fill="none" stroke="#E5C47C" stroke-width="1.25"/>
+      <rect x="-4.8" y="-17" width="9.6" height="5.2" rx="1.1" fill="#D0A95B"/>
+      <path d="M-2.5-16V-13m2.5-3v3m2.5-3v3" stroke="#F8D88C" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+    <g id="tree-bauble-ruby">
+      <circle cx="2" cy="2.5" r="15.25" fill="#09291F" opacity=".28"/>
+      <use href="#tree-cap"/>
+      <circle r="14.2" fill="url(#tree-ruby-glaze)" stroke="#7D2937" stroke-width=".6"/>
+      <path d="M-10.1-5.1Q-9.1-8.7-5.7-10.2" fill="none" stroke="#FFF0D4" stroke-opacity=".79" stroke-width="1.55" stroke-linecap="round"/>
+      <path d="M-11.4 6.5Q0 13 10.8 7.6" fill="none" stroke="#FFD1A0" stroke-opacity=".47" stroke-width=".85"/>
+    </g>
+    <g id="tree-bauble-gold">
+      <circle cx="2" cy="2.5" r="14.8" fill="#09291F" opacity=".25"/>
+      <use href="#tree-cap"/>
+      <circle r="13.7" fill="url(#tree-gold-glaze)" stroke="#A47840" stroke-width=".65"/>
+      <path d="M-5-10.7C-11.7-6-10.9 3.8-6.8 9.7M3.5-11.2C9-6.2 10.1 3.3 5.6 10.4M-.5-11.6Q-3.1 0-.4 11.6" fill="none" stroke="#FFF1BC" stroke-opacity=".56" stroke-width=".9" stroke-linecap="round"/>
+      <ellipse cx="-7" cy="-6.9" rx="2.35" ry="1.25" fill="#FFFBDF" opacity=".8" transform="rotate(-35 -7 -6.9)"/>
+    </g>
+    <g id="tree-bauble-pearl">
+      <circle cx="2" cy="2.5" r="14.5" fill="#09291F" opacity=".25"/>
+      <use href="#tree-cap"/>
+      <circle r="13.5" fill="url(#tree-pearl-glaze)" stroke="#AA9469" stroke-width=".6"/>
+      <path d="M-10.2 1.4C-4.8 4.5 4.8 4.5 10.2 1.4M-9.8 5.2C-4.4 8.3 4.4 8.3 9.8 5.2" fill="none" stroke="#B89457" stroke-opacity=".56" stroke-width=".75"/>
+      <ellipse cx="-5.1" cy="-6.3" rx="2.7" ry="1.5" fill="#FFFDF4" opacity=".93" transform="rotate(-34 -5.1 -6.3)"/>
+    </g>
+    <g id="tree-bauble-drop">
+      <path d="M-.5-13C5.7-11.7 12.5-6.1 12.3 1C12.2 7.9 5.6 14.6 1.6 20C-1.9 15.2-8.9 7.6-8.9 1C-8.9-5.5-5.5-10.7-.5-13Z" fill="#09291F" opacity=".28"/>
+      <use href="#tree-cap"/>
+      <path d="M0-13.9C5.5-12.5 11-6.7 10.9-.2C10.7 6.2 4.2 13 0 18.7C-4.2 13-10.7 6.2-10.9-.2C-11-6.7-5.5-12.5 0-13.9Z" fill="url(#tree-ruby-glaze)" stroke="#7D2937" stroke-width=".65"/>
+      <path d="M-.8-10.1C-4.5-7.6-6.6-3.3-5.9 1.7C-5.4 5.1-3.8 8.7-2.5 10.6M2.7-10C6.4-5.5 7.4-.1 5.5 5.4" fill="none" stroke="#FFD6AC" stroke-opacity=".66" stroke-width=".85" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g id="tree-trunk">
+    <path d="M367 766Q397 780 435 766L430 807 437 856C423 871 383 872 363 857L370 810Z" fill="url(#tree-bark)" stroke="#4B3028" stroke-width="1.6"/>
+    <path d="M383 810Q387 831 380 853M397 817Q393 834 396 862M412 811Q419 837 416 855M422 831L427 852" fill="none" stroke="#CE9170" stroke-opacity=".3" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="tree-boughs">
+    <g>
+      <use href="#tree-base-outline" fill="url(#tree-base-green)" stroke="#193F32" stroke-width="1.2" stroke-opacity=".45" stroke-linejoin="round"/>
+      <g clip-path="url(#tree-base-clip)">
+        <path d="M405 451 C395 516 358 688 289 751 S93 815 53 829 L48 851H370 C355 802 430 587 405 451Z" fill="url(#tree-facet-light)"/>
+        <path d="M400 439 C443 542 471 737 506 768 S700 808 753 813 V843H414 C437 751 415 582 400 439Z" fill="url(#tree-facet-shadow)"/>
+        <use href="#tree-base-outline" fill="none" stroke="url(#tree-rim)" stroke-width="18"/>
+        <g fill="none" stroke="#A9C597" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#tree-sprig-fork" transform="translate(121 765) rotate(202) scale(1.02)" opacity="0.13"/>
+          <use href="#tree-sprig-fine" transform="translate(157 733) rotate(155) scale(0.75)" opacity="0.31"/>
+          <use href="#tree-sprig-fork" transform="translate(171 785) rotate(170) scale(1.02)" opacity="0.26"/>
+          <use href="#tree-sprig-fork" transform="translate(213 753) rotate(183) scale(1.04)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(239 797) rotate(158) scale(1.16)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(273 769) rotate(175) scale(1.08)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(314 803) rotate(161) scale(0.86)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(323 738) rotate(176) scale(0.65)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(376 782) rotate(154) scale(0.72)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(431 790) rotate(18) scale(0.8)" opacity="0.13"/>
+          <use href="#tree-sprig-fine" transform="translate(451 753) rotate(28) scale(0.87)" opacity="0.31"/>
+          <use href="#tree-sprig-fork" transform="translate(486 782) rotate(21) scale(0.88)" opacity="0.26"/>
+          <use href="#tree-sprig-fork" transform="translate(527 750) rotate(19) scale(0.92)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(557 791) rotate(13) scale(1.1)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(609 745) rotate(26) scale(0.76)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(628 771) rotate(13) scale(0.82)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(662 775) rotate(14) scale(0.94)" opacity="0.23"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <use href="#tree-low-outline" fill="url(#tree-low-green)" stroke="#193F32" stroke-width="1.2" stroke-opacity=".45" stroke-linejoin="round"/>
+      <g clip-path="url(#tree-low-clip)">
+        <path d="M405 371 C395 436 358 565 289 628 S137 692 97 706 L92 728H370 C355 679 430 507 405 371Z" fill="url(#tree-facet-light)"/>
+        <path d="M400 359 C443 462 471 614 506 645 S656 685 709 690 V720H414 C437 628 415 502 400 359Z" fill="url(#tree-facet-shadow)"/>
+        <use href="#tree-low-outline" fill="none" stroke="url(#tree-rim)" stroke-width="18"/>
+        <g fill="none" stroke="#A9C597" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#tree-sprig-fork" transform="translate(163 652) rotate(165) scale(0.71)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(204 626) rotate(147) scale(0.86)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(213 674) rotate(172) scale(0.92)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(252 646) rotate(170) scale(0.95)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(278 686) rotate(175) scale(0.76)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(295 620) rotate(170) scale(0.82)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(331 676) rotate(166) scale(0.77)" opacity="0.13"/>
+          <use href="#tree-sprig-fine" transform="translate(357 648) rotate(176) scale(0.78)" opacity="0.31"/>
+          <use href="#tree-sprig-fork" transform="translate(415 668) rotate(26) scale(0.72)" opacity="0.26"/>
+          <use href="#tree-sprig-fork" transform="translate(446 644) rotate(26) scale(0.77)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(476 676) rotate(27) scale(0.87)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(518 656) rotate(18) scale(1.04)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(549 680) rotate(14) scale(0.74)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(557 616) rotate(29) scale(0.71)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(591 653) rotate(17) scale(0.9)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(620 654) rotate(15) scale(0.67)" opacity="0.13"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <use href="#tree-middle-outline" fill="url(#tree-middle-green)" stroke="#193F32" stroke-width="1.2" stroke-opacity=".45" stroke-linejoin="round"/>
+      <g clip-path="url(#tree-middle-clip)">
+        <path d="M405 276 C395 341 358 441 289 504 S181 568 141 582 L136 604H370 C355 555 430 412 405 276Z" fill="url(#tree-facet-light)"/>
+        <path d="M400 264 C443 367 471 490 506 521 S612 561 665 566 V596H414 C437 504 415 407 400 264Z" fill="url(#tree-facet-shadow)"/>
+        <use href="#tree-middle-outline" fill="none" stroke="url(#tree-rim)" stroke-width="18"/>
+        <g fill="none" stroke="#A9C597" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#tree-sprig-fork" transform="translate(202 526) rotate(179) scale(0.64)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(233 505) rotate(161) scale(0.78)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(246 544) rotate(169) scale(0.73)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(277 521) rotate(171) scale(0.8)" opacity="0.13"/>
+          <use href="#tree-sprig-fine" transform="translate(312 551) rotate(169) scale(0.73)" opacity="0.31"/>
+          <use href="#tree-sprig-fork" transform="translate(344 528) rotate(157) scale(0.64)" opacity="0.26"/>
+          <use href="#tree-sprig-fork" transform="translate(387 551) rotate(18) scale(0.5)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(422 532) rotate(21) scale(0.63)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(461 553) rotate(22) scale(0.64)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(487 520) rotate(24) scale(0.7)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(531 539) rotate(23) scale(0.9)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(557 512) rotate(20) scale(0.72)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(577 529) rotate(19) scale(0.56)" opacity="0.13"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <use href="#tree-high-outline" fill="url(#tree-high-green)" stroke="#193F32" stroke-width="1.2" stroke-opacity=".45" stroke-linejoin="round"/>
+      <g clip-path="url(#tree-high-clip)">
+        <path d="M405 190 C395 255 358 317 289 380 S242 444 202 458 L197 480H370 C355 431 430 326 405 190Z" fill="url(#tree-facet-light)"/>
+        <path d="M400 178 C443 281 471 366 506 397 S551 437 604 442 V472H414 C437 380 415 321 400 178Z" fill="url(#tree-facet-shadow)"/>
+        <use href="#tree-high-outline" fill="none" stroke="url(#tree-rim)" stroke-width="18"/>
+        <g fill="none" stroke="#A9C597" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#tree-sprig-fork" transform="translate(259 405) rotate(156) scale(0.52)" opacity="0.13"/>
+          <use href="#tree-sprig-fine" transform="translate(279 420) rotate(171) scale(0.56)" opacity="0.31"/>
+          <use href="#tree-sprig-fork" transform="translate(312 395) rotate(159) scale(0.7)" opacity="0.26"/>
+          <use href="#tree-sprig-fork" transform="translate(316 440) rotate(166) scale(0.62)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(359 423) rotate(156) scale(0.63)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(418 426) rotate(31) scale(0.6)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(459 395) rotate(29) scale(0.63)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(485 426) rotate(19) scale(0.72)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(519 412) rotate(22) scale(0.57)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(539 416) rotate(24) scale(0.51)" opacity="0.13"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <use href="#tree-crown-outline" fill="url(#tree-crown-green)" stroke="#193F32" stroke-width="1.2" stroke-opacity=".45" stroke-linejoin="round"/>
+      <g clip-path="url(#tree-crown-clip)">
+        <path d="M405 102 C395 167 358 183 289 246 S313 310 273 324 L268 346H370 C355 297 430 238 405 102Z" fill="url(#tree-facet-light)"/>
+        <path d="M400 90 C443 193 471 232 506 263 S480 303 533 308 V338H414 C437 246 415 233 400 90Z" fill="url(#tree-facet-shadow)"/>
+        <use href="#tree-crown-outline" fill="none" stroke="url(#tree-rim)" stroke-width="18"/>
+        <g fill="none" stroke="#A9C597" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#tree-sprig-fork" transform="translate(323 265) rotate(157) scale(0.47)" opacity="0.21"/>
+          <use href="#tree-sprig-fine" transform="translate(327 299) rotate(167) scale(0.46)" opacity="0.16"/>
+          <use href="#tree-sprig-fork" transform="translate(360 279) rotate(162) scale(0.52)" opacity="0.34"/>
+          <use href="#tree-sprig-fork" transform="translate(373 303) rotate(151) scale(0.42)" opacity="0.29"/>
+          <use href="#tree-sprig-fine" transform="translate(418 272) rotate(30) scale(0.5)" opacity="0.23"/>
+          <use href="#tree-sprig-fork" transform="translate(450 297) rotate(25) scale(0.48)" opacity="0.18"/>
+          <use href="#tree-sprig-fork" transform="translate(472 281) rotate(29) scale(0.47)" opacity="0.13"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="tree-lights">
+    <g>
+      <path d="M348 250C377 281 433 293 466 240" fill="none" stroke="#172D26" stroke-opacity=".45" stroke-width="4.1" stroke-linecap="round" transform="translate(0 1)"/>
+      <path d="M348 250C377 281 433 293 466 240" fill="none" stroke="url(#tree-wire)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#tree-bulb" transform="translate(353.8 255.63) rotate(-9) scale(0.63)"/>
+      <use href="#tree-bulb" transform="translate(364.53 263.71) rotate(7) scale(0.85)"/>
+      <use href="#tree-bulb" transform="translate(373.75 268.83) rotate(0) scale(1.07)"/>
+      <use href="#tree-bulb" transform="translate(387.75 274.02) rotate(-9) scale(0.74)"/>
+      <use href="#tree-bulb" transform="translate(398.97 276.11) rotate(7) scale(0.96)"/>
+      <use href="#tree-bulb" transform="translate(411.16 276.32) rotate(0) scale(0.63)"/>
+      <use href="#tree-bulb" transform="translate(425.69 273.53) rotate(-9) scale(0.85)"/>
+      <use href="#tree-bulb" transform="translate(435.74 269.36) rotate(7) scale(1.07)"/>
+      <use href="#tree-bulb" transform="translate(448.97 260.32) rotate(0) scale(0.74)"/>
+      <use href="#tree-bulb" transform="translate(459.89 248.77) rotate(-9) scale(0.96)"/>
+    </g>
+    <g>
+      <path d="M281 372C350 432 448 435 503 383" fill="none" stroke="#172D26" stroke-opacity=".45" stroke-width="4.1" stroke-linecap="round" transform="translate(0 1)"/>
+      <path d="M281 372C350 432 448 435 503 383" fill="none" stroke="url(#tree-wire)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#tree-bulb" transform="translate(289.95 379.34) rotate(-9) scale(0.78)"/>
+      <use href="#tree-bulb" transform="translate(305.23 390.05) rotate(7) scale(1)"/>
+      <use href="#tree-bulb" transform="translate(317.59 397.26) rotate(0) scale(0.67)"/>
+      <use href="#tree-bulb" transform="translate(335.58 405.74) rotate(-9) scale(0.89)"/>
+      <use href="#tree-bulb" transform="translate(349.65 410.88) rotate(7) scale(1.11)"/>
+      <use href="#tree-bulb" transform="translate(364.83 415.06) rotate(0) scale(0.78)"/>
+      <use href="#tree-bulb" transform="translate(383.02 418.29) rotate(-9) scale(1)"/>
+      <use href="#tree-bulb" transform="translate(395.86 419.43) rotate(7) scale(0.67)"/>
+      <use href="#tree-bulb" transform="translate(413.36 419.44) rotate(0) scale(0.89)"/>
+      <use href="#tree-bulb" transform="translate(428.68 417.92) rotate(-9) scale(1.11)"/>
+      <use href="#tree-bulb" transform="translate(441.63 415.44) rotate(7) scale(0.78)"/>
+      <use href="#tree-bulb" transform="translate(458.61 410.31) rotate(0) scale(1)"/>
+      <use href="#tree-bulb" transform="translate(470.26 405.38) rotate(-9) scale(0.67)"/>
+      <use href="#tree-bulb" transform="translate(483.53 398.07) rotate(7) scale(0.89)"/>
+      <use href="#tree-bulb" transform="translate(496.7 388.57) rotate(0) scale(1.11)"/>
+    </g>
+    <g>
+      <path d="M217 483C291 565 486 585 565 487" fill="none" stroke="#172D26" stroke-opacity=".45" stroke-width="4.1" stroke-linecap="round" transform="translate(0 1)"/>
+      <path d="M217 483C291 565 486 585 565 487" fill="none" stroke="url(#tree-wire)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#tree-bulb" transform="translate(223.47 489.72) rotate(-9) scale(0.93)"/>
+      <use href="#tree-bulb" transform="translate(235.24 500.1) rotate(7) scale(1.15)"/>
+      <use href="#tree-bulb" transform="translate(245.34 507.62) rotate(0) scale(0.82)"/>
+      <use href="#tree-bulb" transform="translate(260.86 517.38) rotate(-9) scale(1.04)"/>
+      <use href="#tree-bulb" transform="translate(273.63 524.12) rotate(7) scale(0.71)"/>
+      <use href="#tree-bulb" transform="translate(287.98 530.58) rotate(0) scale(0.93)"/>
+      <use href="#tree-bulb" transform="translate(305.96 537.28) rotate(-9) scale(1.15)"/>
+      <use href="#tree-bulb" transform="translate(319.17 541.33) rotate(7) scale(0.82)"/>
+      <use href="#tree-bulb" transform="translate(337.9 545.95) rotate(0) scale(1.04)"/>
+      <use href="#tree-bulb" transform="translate(355.03 549.1) rotate(-9) scale(0.71)"/>
+      <use href="#tree-bulb" transform="translate(370.1 551.07) rotate(7) scale(0.93)"/>
+      <use href="#tree-bulb" transform="translate(390.79 552.57) rotate(0) scale(1.15)"/>
+      <use href="#tree-bulb" transform="translate(405.72 552.78) rotate(-9) scale(0.82)"/>
+      <use href="#tree-bulb" transform="translate(423.62 552.05) rotate(7) scale(1.04)"/>
+      <use href="#tree-bulb" transform="translate(442.57 550.03) rotate(0) scale(0.71)"/>
+      <use href="#tree-bulb" transform="translate(456.4 547.68) rotate(-9) scale(0.93)"/>
+      <use href="#tree-bulb" transform="translate(475.57 543.08) rotate(7) scale(1.15)"/>
+      <use href="#tree-bulb" transform="translate(490.51 538.25) rotate(0) scale(0.82)"/>
+      <use href="#tree-bulb" transform="translate(504.67 532.5) rotate(-9) scale(1.04)"/>
+      <use href="#tree-bulb" transform="translate(521.65 523.78) rotate(7) scale(0.71)"/>
+      <use href="#tree-bulb" transform="translate(532.88 516.65) rotate(0) scale(0.93)"/>
+      <use href="#tree-bulb" transform="translate(546.72 505.92) rotate(-9) scale(1.15)"/>
+      <use href="#tree-bulb" transform="translate(558.75 494.25) rotate(7) scale(0.82)"/>
+    </g>
+    <g>
+      <path d="M159 642C268 732 503 747 626 646" fill="none" stroke="#172D26" stroke-opacity=".45" stroke-width="4.1" stroke-linecap="round" transform="translate(0 1)"/>
+      <path d="M159 642C268 732 503 747 626 646" fill="none" stroke="url(#tree-wire)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#tree-bulb" transform="translate(166.44 647.88) rotate(-9) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(179.42 657.05) rotate(7) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(190.17 663.77) rotate(0) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(206.25 672.64) rotate(-9) scale(1.19)"/>
+      <use href="#tree-bulb" transform="translate(219.21 678.9) rotate(7) scale(0.86)"/>
+      <use href="#tree-bulb" transform="translate(233.59 685.08) rotate(0) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(251.43 691.74) rotate(-9) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(264.47 695.99) rotate(7) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(282.93 701.19) rotate(0) scale(1.19)"/>
+      <use href="#tree-bulb" transform="translate(299.85 705.19) rotate(-9) scale(0.86)"/>
+      <use href="#tree-bulb" transform="translate(314.8 708.16) rotate(7) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(335.5 711.44) rotate(0) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(350.59 713.24) rotate(-9) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(368.93 714.78) rotate(7) scale(1.19)"/>
+      <use href="#tree-bulb" transform="translate(388.72 715.66) rotate(0) scale(0.86)"/>
+      <use href="#tree-bulb" transform="translate(403.45 715.79) rotate(-9) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(424.37 715.19) rotate(7) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(441.2 714.03) rotate(0) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(457.66 712.28) rotate(-9) scale(1.19)"/>
+      <use href="#tree-bulb" transform="translate(478.27 709.21) rotate(7) scale(0.86)"/>
+      <use href="#tree-bulb" transform="translate(492.58 706.46) rotate(0) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(511.22 702.06) rotate(-9) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(528.67 697.03) rotate(7) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(542.48 692.36) rotate(0) scale(1.19)"/>
+      <use href="#tree-bulb" transform="translate(561.28 684.9) rotate(-9) scale(0.86)"/>
+      <use href="#tree-bulb" transform="translate(574.82 678.65) rotate(7) scale(1.08)"/>
+      <use href="#tree-bulb" transform="translate(589.45 670.93) rotate(0) scale(0.75)"/>
+      <use href="#tree-bulb" transform="translate(605.47 661.13) rotate(-9) scale(0.97)"/>
+      <use href="#tree-bulb" transform="translate(616.42 653.47) rotate(7) scale(1.19)"/>
+    </g>
+  </g>
+  <g id="tree-ornaments">
+    <use href="#tree-bauble-ruby" transform="translate(371 233) rotate(-8) scale(0.81)"/>
+    <use href="#tree-bauble-gold" transform="translate(439 267) rotate(9) scale(0.75)"/>
+    <use href="#tree-bauble-pearl" transform="translate(316 356) rotate(11) scale(0.78)"/>
+    <use href="#tree-bauble-ruby" transform="translate(464 350) rotate(-12) scale(1.06)"/>
+    <use href="#tree-bauble-drop" transform="translate(382 372) rotate(9) scale(0.79)"/>
+    <use href="#tree-bauble-gold" transform="translate(259 502) rotate(7) scale(0.91)"/>
+    <use href="#tree-bauble-ruby" transform="translate(329 477) rotate(-10) scale(1.1)"/>
+    <use href="#tree-bauble-pearl" transform="translate(426 493) rotate(8) scale(0.86)"/>
+    <use href="#tree-bauble-gold" transform="translate(524 455) rotate(-8) scale(0.81)"/>
+    <use href="#tree-bauble-drop" transform="translate(520 544) rotate(7) scale(0.94)"/>
+    <use href="#tree-bauble-pearl" transform="translate(211 626) rotate(6) scale(0.82)"/>
+    <use href="#tree-bauble-ruby" transform="translate(291 604) rotate(13) scale(1.08)"/>
+    <use href="#tree-bauble-gold" transform="translate(396 620) rotate(-9) scale(0.99)"/>
+    <use href="#tree-bauble-ruby" transform="translate(511 616) rotate(-11) scale(1.17)"/>
+    <use href="#tree-bauble-pearl" transform="translate(593 628) rotate(5) scale(0.97)"/>
+    <use href="#tree-bauble-ruby" transform="translate(175 759) rotate(10) scale(0.96)"/>
+    <use href="#tree-bauble-gold" transform="translate(260 740) rotate(-13) scale(1.17)"/>
+    <use href="#tree-bauble-pearl" transform="translate(363 765) rotate(-13) scale(1.02)"/>
+    <use href="#tree-bauble-drop" transform="translate(447 738) rotate(7) scale(1.12)"/>
+    <use href="#tree-bauble-gold" transform="translate(550 761) rotate(-11) scale(1.07)"/>
+    <use href="#tree-bauble-ruby" transform="translate(631 744) rotate(7) scale(0.95)"/>
+  </g>
+  <g id="tree-star">
+    <path d="M398 99.5L403 99.5L402 126.5L397.7 126Z" fill="#B88344"/>
+    <path d="M399.5 22L414.8 55.4 451.4 59.7 424.3 84.6 431.7 120.6 399.5 102.5 367.3 120.6 374.7 84.6 347.6 59.7 384.2 55.4Z" fill="url(#tree-star-metal)" stroke="#BE8C4B" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M399.5 22V75L384.2 55.4Z" fill="#FFF7D2" opacity=".78"/>
+    <path d="M451.4 59.7L399.5 75 414.8 55.4Z" fill="#FFE9A9" opacity=".92"/>
+    <path d="M431.7 120.6L399.5 75 424.3 84.6Z" fill="#F6D17C" opacity=".75"/>
+    <path d="M367.3 120.6L399.5 75V102.5Z" fill="#C79243" opacity=".82"/>
+    <path d="M347.6 59.7L399.5 75 374.7 84.6Z" fill="#FFF0BD" opacity=".72"/>
+    <path d="M399.5 22V75L347.6 59.7M399.5 75L431.7 120.6" fill="none" stroke="#FFF4C6" stroke-width="1.15" stroke-opacity=".56" stroke-linecap="round"/>
+  </g>
+</svg>

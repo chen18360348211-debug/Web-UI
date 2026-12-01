@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-labelledby="emerald-bauble-title">
+  <title id="emerald-bauble-title">带金色挂绳的绿色圣诞彩球</title>
+  <defs>
+    <circle id="emerald-bauble-body" cx="240" cy="389" r="165"/>
+    <path id="emerald-bauble-cord" d="M240 186C229 160 209 131 199 100C188 68 201 42 225 35C248 28 273 42 280 67C288 96 273 130 259 154C249 171 244 180 240 186Z"/>
+    <path id="emerald-bauble-cap" d="M205 211Q205 206 212 204Q240 199 268 204Q275 206 275 211L277 234Q277 241 272 243Q267 246 262 242Q257 251 249 245Q240 252 231 245Q223 251 218 242Q213 246 208 243Q203 241 203 234Z"/>
+    <clipPath id="emerald-bauble-glass-clip"><use href="#emerald-bauble-body"/></clipPath>
+    <clipPath id="emerald-bauble-cap-clip"><use href="#emerald-bauble-cap"/></clipPath>
+    <radialGradient id="emerald-bauble-glass" gradientUnits="userSpaceOnUse" cx="177" cy="314" r="264">
+      <stop stop-color="#77BD96"/>
+      <stop offset=".23" stop-color="#52A47B"/>
+      <stop offset=".46" stop-color="#28845D"/>
+      <stop offset=".66" stop-color="#12684C"/>
+      <stop offset=".84" stop-color="#0D4D3A"/>
+      <stop offset="1" stop-color="#163B31"/>
+    </radialGradient>
+    <radialGradient id="emerald-bauble-depth" gradientUnits="userSpaceOnUse" cx="229" cy="363" r="200">
+      <stop offset=".53" stop-color="#073528" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#0A372C" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#06261D" stop-opacity=".38"/>
+    </radialGradient>
+    <radialGradient id="emerald-bauble-shine">
+      <stop stop-color="#CBF7CD" stop-opacity=".53"/>
+      <stop offset=".45" stop-color="#B7E8B7" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#C3EDC4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emerald-bauble-reflection">
+      <stop stop-color="#89CDAB" stop-opacity=".39"/>
+      <stop offset=".49" stop-color="#79C7A2" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#6CBA92" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emerald-bauble-flash" x1="17%" y1="4%" x2="94%" y2="96%">
+      <stop stop-color="#D9F5D1" stop-opacity=".83"/>
+      <stop offset=".53" stop-color="#C4EAC2" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#B9E6BA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="emerald-bauble-rim" x1="12%" y1="13%" x2="86%" y2="84%">
+      <stop stop-color="#A4D3A7"/>
+      <stop offset=".47" stop-color="#2C7958"/>
+      <stop offset="1" stop-color="#0D3F2D"/>
+    </linearGradient>
+    <linearGradient id="emerald-bauble-gilt" gradientUnits="userSpaceOnUse" x1="74" x2="406" y1="441" y2="445">
+      <stop stop-color="#B28E4D" stop-opacity=".53"/>
+      <stop offset=".17" stop-color="#E4C67E" stop-opacity=".88"/>
+      <stop offset=".43" stop-color="#F5D891"/>
+      <stop offset=".72" stop-color="#D5AD5D" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#A47B45" stop-opacity=".39"/>
+    </linearGradient>
+    <linearGradient id="emerald-bauble-ribbon" x1="0%" y1="0%" x2="90%" y2="72%">
+      <stop stop-color="#AE8449"/>
+      <stop offset=".22" stop-color="#E4C584"/>
+      <stop offset=".49" stop-color="#DABA73"/>
+      <stop offset=".73" stop-color="#F7E0A4"/>
+      <stop offset="1" stop-color="#A5743B"/>
+    </linearGradient>
+    <linearGradient id="emerald-bauble-metal" x1="0%" y1="52%" x2="100%" y2="48%">
+      <stop stop-color="#906031"/>
+      <stop offset=".14" stop-color="#BF9353"/>
+      <stop offset=".33" stop-color="#F2D792"/>
+      <stop offset=".52" stop-color="#D5AF68"/>
+      <stop offset=".66" stop-color="#EACC86"/>
+      <stop offset=".86" stop-color="#A6753F"/>
+      <stop offset="1" stop-color="#83552E"/>
+    </linearGradient>
+    <linearGradient id="emerald-bauble-metal-shade" x1="1%" y1="16%" x2="7%" y2="100%">
+      <stop stop-color="#FFF0BA" stop-opacity=".37"/>
+      <stop offset=".35" stop-color="#FFF0BA" stop-opacity="0"/>
+      <stop offset="1" stop-color="#775130" stop-opacity=".43"/>
+    </linearGradient>
+  </defs>
+  <g id="emerald-bauble-globe">
+    <use href="#emerald-bauble-body" fill="url(#emerald-bauble-glass)"/>
+    <g clip-path="url(#emerald-bauble-glass-clip)">
+      <use href="#emerald-bauble-body" fill="url(#emerald-bauble-depth)"/>
+      <ellipse cx="161" cy="317" rx="69" ry="45" transform="rotate(-48 161 317)" fill="url(#emerald-bauble-shine)"/>
+      <ellipse cx="325" cy="466" rx="64" ry="34" transform="rotate(-47 325 466)" fill="url(#emerald-bauble-reflection)"/>
+      <path d="M114 356C127 319 153 291 187 273C194 270 201 271 201 275C200 279 194 281 188 284C161 300 140 327 129 354C126 361 123 365 118 364C114 363 112 360 114 356Z" fill="url(#emerald-bauble-flash)"/>
+      <path d="M108 375C108 372 110 370 112 370C115 370 116 373 116 376L115 384C115 387 113 389 110 389C108 389 107 387 107 384Z" fill="#D8F4CC" opacity=".38"/>
+      <path d="M112 444C136 494 182 526 236 536C282 545 333 526 370 487C344 523 301 549 248 551C189 550 134 514 112 444Z" fill="#66AD85" opacity=".17"/>
+      <path d="M76 431C138 485 331 492 404 429M77 439C147 497 334 502 402 438" fill="none" stroke="#104932" stroke-opacity=".37" stroke-width="3" transform="translate(0 1.35)"/>
+      <path d="M76 431C138 485 331 492 404 429" fill="none" stroke="url(#emerald-bauble-gilt)" stroke-width="2.5"/>
+      <path d="M77 439C147 497 334 502 402 438" fill="none" stroke="url(#emerald-bauble-gilt)" stroke-width="1.2" stroke-opacity=".88"/>
+      <path d="M195 235Q240 218 285 235Q263 249 240 254Q218 249 195 235Z" fill="#133C2E" opacity=".26"/>
+    </g>
+    <use href="#emerald-bauble-body" fill="none" stroke="url(#emerald-bauble-rim)" stroke-width="1.4"/>
+  </g>
+  <g id="emerald-bauble-hanger">
+    <ellipse cx="240" cy="198" rx="12" ry="14" fill="none" stroke="#80552F" stroke-width="6.2"/>
+    <ellipse cx="240" cy="198" rx="12" ry="14" fill="none" stroke="url(#emerald-bauble-metal)" stroke-width="4"/>
+    <path d="M232 189Q237 183 243 186" fill="none" stroke="#FBE4A7" stroke-opacity=".85" stroke-width="1.3" stroke-linecap="round"/>
+    <use href="#emerald-bauble-cap" fill="url(#emerald-bauble-metal)" stroke="#866035" stroke-width="1.6" stroke-linejoin="round"/>
+    <g clip-path="url(#emerald-bauble-cap-clip)">
+      <path d="M210 208L208 243M219 204L216 244M229 202L227 247M240 201V248M251 202L253 247M261 204L264 244M270 208L272 243" fill="none" stroke="#956435" stroke-width="2.1" stroke-opacity=".55"/>
+      <path d="M213 208L211 243M223 205L220 245M233 203L231 248M244 202L244 248M255 203L257 248M265 205L268 245M273 208L275 243" fill="none" stroke="#FFF2B8" stroke-width="1.5" stroke-opacity=".48"/>
+      <use href="#emerald-bauble-cap" fill="url(#emerald-bauble-metal-shade)"/>
+      <path d="M202 211Q240 202 278 211" fill="none" stroke="#F6DE9E" stroke-width="2.3" stroke-opacity=".79"/>
+    </g>
+  </g>
+  <g id="emerald-bauble-hanging-cord" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#emerald-bauble-cord" stroke="#835831" stroke-width="8.8"/>
+    <use href="#emerald-bauble-cord" stroke="url(#emerald-bauble-ribbon)" stroke-width="6.05"/>
+    <use href="#emerald-bauble-cord" stroke="#986537" stroke-width="1.45" stroke-dasharray="1.35 4.1" stroke-opacity=".58"/>
+    <use href="#emerald-bauble-cord" stroke="#FFF0B8" stroke-width="1.55" stroke-dasharray="1.1 4.35" stroke-opacity=".8" transform="translate(-1.4 -.65)"/>
+    <path d="M241 181Q234 191 232 196M239 182Q243 190 249 193" stroke="#825731" stroke-width="5.8"/>
+    <path d="M241 181Q234 191 232 196M239 182Q243 190 249 193" stroke="#D7B36C" stroke-width="3.5"/>
+    <path d="M233 179C237 175 246 176 249 181C251 185 246 190 240 190C234 190 230 184 233 179Z" fill="url(#emerald-bauble-ribbon)" stroke="#8F6237" stroke-width="1.6"/>
+    <path d="M234 182Q240 179 246 182M237 187Q242 184 247 185" stroke="#F4DC98" stroke-width="1.3" opacity=".89"/>
+  </g>
+</svg>

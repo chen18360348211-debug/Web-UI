@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="546" height="630" viewBox="68 16 546 630" role="img" aria-labelledby="santa-portrait-title">
+  <title id="santa-portrait-title">微笑的圣诞老人头像</title>
+  <defs>
+    <path id="santa-portrait-cap-outline" d="M145 240C148 182 175 129 220 90C263 52 315 30 367 42C426 55 464 96 512 134C533 150 556 171 553 187C551 203 528 202 510 192C480 173 465 151 446 143C448 182 465 212 462 242C418 261 215 270 145 240Z"/>
+    <path id="santa-portrait-beard-outline" d="M162 323C151 337 145 356 134 379C116 407 111 438 118 465C123 482 130 493 125 503C128 527 146 541 169 547C177 568 198 581 220 577C233 595 253 603 272 595C285 610 301 620 320 617C344 620 364 609 376 595C396 601 415 587 424 570C446 574 465 559 476 539C497 535 506 515 506 496C520 477 518 450 511 430C506 402 490 383 484 359C480 340 470 328 453 321C445 351 432 371 404 382C382 392 346 386 317 385C284 384 256 391 226 386C197 380 179 349 170 328Z"/>
+    <path id="santa-portrait-trim-outline" d="M145 209C174 195 211 190 249 193C300 199 343 186 390 186C426 184 461 194 474 212C482 223 485 233 481 246C485 262 474 277 458 282C445 288 437 281 426 280C386 273 361 277 327 279C281 283 257 288 219 282C194 278 183 282 165 283C142 290 119 275 121 253C117 241 122 228 130 221C131 215 138 211 145 209Z"/>
+    <path id="santa-portrait-face-outline" d="M185 241C220 214 266 207 315 211C374 208 425 222 449 258C464 280 469 316 466 350C466 397 442 446 401 471C353 496 294 499 239 476C191 456 165 416 157 367C149 322 154 267 185 241Z"/>
+    <path id="santa-portrait-mouth-outline" d="M263 404C282 394 328 393 350 404C356 419 342 437 322 442C299 449 276 437 264 422C260 416 260 408 263 404Z"/>
+    <clipPath id="santa-portrait-cap-clip"><use href="#santa-portrait-cap-outline"/></clipPath>
+    <clipPath id="santa-portrait-beard-clip"><use href="#santa-portrait-beard-outline"/></clipPath>
+    <clipPath id="santa-portrait-trim-clip"><use href="#santa-portrait-trim-outline"/></clipPath>
+    <clipPath id="santa-portrait-face-clip"><use href="#santa-portrait-face-outline"/></clipPath>
+    <clipPath id="santa-portrait-mouth-clip"><use href="#santa-portrait-mouth-outline"/></clipPath>
+    <linearGradient id="santa-portrait-cap-red" x1="20%" y1="10%" x2="84%" y2="89%">
+      <stop stop-color="#D55B60"/><stop offset=".29" stop-color="#B94150"/><stop offset=".66" stop-color="#982740"/><stop offset="1" stop-color="#751E35"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-cap-fold" x1="33%" y1="7%" x2="82%" y2="95%">
+      <stop stop-color="#6E2236" stop-opacity="0"/><stop offset=".68" stop-color="#702134" stop-opacity=".34"/><stop offset="1" stop-color="#59192E" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-cap-light" x1="13%" y1="3%" x2="90%" y2="90%">
+      <stop stop-color="#FF9A83" stop-opacity=".62"/><stop offset="1" stop-color="#F18178" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-trim-fur" x1="25%" y1="13%" x2="60%" y2="93%">
+      <stop stop-color="#FFFAEE"/><stop offset=".52" stop-color="#F6EEE1"/><stop offset="1" stop-color="#D5CFCA"/>
+    </linearGradient>
+    <radialGradient id="santa-portrait-pom-fur" cx="29%" cy="24%" r="81%">
+      <stop stop-color="#FFFDF5"/><stop offset=".52" stop-color="#F8F0E2"/><stop offset="1" stop-color="#CDC8C6"/>
+    </radialGradient>
+    <linearGradient id="santa-portrait-beard-fur" x1="25%" y1="12%" x2="81%" y2="97%">
+      <stop stop-color="#FFF9EB"/><stop offset=".45" stop-color="#F6F0E6"/><stop offset=".72" stop-color="#EDE7E0"/><stop offset="1" stop-color="#D3CED1"/>
+    </linearGradient>
+    <radialGradient id="santa-portrait-beard-sheen" gradientUnits="userSpaceOnUse" cx="241" cy="445" r="187">
+      <stop stop-color="#FFFDF4" stop-opacity=".68"/><stop offset="1" stop-color="#FFFDF4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="santa-portrait-beard-fold" x1="37%" y1="18%" x2="83%" y2="94%">
+      <stop stop-color="#ABA0A9" stop-opacity="0"/><stop offset=".6" stop-color="#ADA3AA" stop-opacity=".18"/><stop offset="1" stop-color="#928995" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-moustache" x1="35%" y1="4%" x2="72%" y2="92%">
+      <stop stop-color="#FFFEF4"/><stop offset=".69" stop-color="#F5EDE1"/><stop offset="1" stop-color="#DAD0CD"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-skin" gradientUnits="userSpaceOnUse" x1="245" y1="238" x2="376" y2="464">
+      <stop stop-color="#FFE4C9"/><stop offset=".52" stop-color="#F2BD9C"/><stop offset="1" stop-color="#CD8B75"/>
+    </linearGradient>
+    <radialGradient id="santa-portrait-rosy">
+      <stop stop-color="#D76968" stop-opacity=".58"/><stop offset=".59" stop-color="#E48A79" stop-opacity=".34"/><stop offset="1" stop-color="#DE7C75" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="santa-portrait-nose-skin" x1="19%" y1="12%" x2="70%" y2="94%">
+      <stop stop-color="#FFD8B8"/><stop offset=".59" stop-color="#E8A58A"/><stop offset="1" stop-color="#CF7D6F"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-ear-skin" x1="17%" y1="9%" x2="76%" y2="95%">
+      <stop stop-color="#F5C4A6"/><stop offset="1" stop-color="#DB897C"/>
+    </linearGradient>
+    <linearGradient id="santa-portrait-frame" gradientUnits="userSpaceOnUse" x1="216" y1="300" x2="390" y2="364">
+      <stop stop-color="#9A6A46"/><stop offset=".27" stop-color="#DBAD71"/><stop offset=".56" stop-color="#A7754F"/><stop offset=".78" stop-color="#D3A072"/><stop offset="1" stop-color="#906247"/>
+    </linearGradient>
+  </defs>
+
+  <g id="santa-portrait-ears">
+    <path d="M168 298C150 284 130 291 125 309C119 331 132 361 150 370C163 377 176 365 178 347Z" fill="url(#santa-portrait-ear-skin)" stroke="#C98973" stroke-width="1.45"/>
+    <path d="M451 298C470 282 488 292 491 310C495 333 482 359 465 369C450 377 443 360 443 344Z" fill="url(#santa-portrait-ear-skin)" stroke="#C98973" stroke-width="1.45"/>
+    <path d="M135 315C139 304 156 304 164 319C155 313 145 318 145 326C145 338 151 343 156 346M482 314C474 304 459 312 454 323C466 315 476 324 475 333C473 341 468 346 464 348" fill="none" stroke="#BC786E" stroke-opacity=".6" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <g id="santa-portrait-cheeks">
+    <use href="#santa-portrait-face-outline" fill="url(#santa-portrait-skin)" stroke="#CD9078" stroke-width="1.6"/>
+    <g clip-path="url(#santa-portrait-face-clip)">
+      <path d="M150 253C205 240 255 263 302 258C365 252 421 237 471 262L472 302C431 265 386 278 347 279C279 283 202 269 159 302Z" fill="#BC7969" opacity=".22"/>
+      <ellipse cx="199" cy="350" rx="63" ry="43" fill="url(#santa-portrait-rosy)" transform="rotate(-14 199 350)"/>
+      <ellipse cx="428" cy="351" rx="62" ry="43" fill="url(#santa-portrait-rosy)" transform="rotate(13 428 351)"/>
+      <path d="M189 349Q198 345 205 345M413 345Q423 345 431 350" fill="none" stroke="#FFF0D9" stroke-opacity=".4" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="santa-portrait-side-hair" fill="url(#santa-portrait-trim-fur)" stroke="#D5CBC3" stroke-width="1.27" stroke-linejoin="round">
+    <path d="M183 246C164 267 163 284 174 301C177 314 167 327 162 335C161 345 167 356 159 368C151 381 140 383 132 379C143 363 134 352 136 340C132 330 131 316 137 306C129 288 135 269 145 253Z"/>
+    <path d="M432 246C452 267 452 284 443 300C441 315 452 326 455 334C463 345 452 353 461 367C469 379 482 382 488 378C478 361 486 352 483 339C488 327 486 317 480 304C489 286 478 261 468 254Z"/>
+  </g>
+
+  <g id="santa-portrait-beard">
+    <use href="#santa-portrait-beard-outline" fill="url(#santa-portrait-beard-fur)" stroke="#D3CCCA" stroke-width="1.65"/>
+    <g clip-path="url(#santa-portrait-beard-clip)">
+      <use href="#santa-portrait-beard-outline" fill="url(#santa-portrait-beard-sheen)"/>
+      <path d="M151 388C119 433 152 490 205 507C232 515 254 508 273 518C297 531 292 565 273 578C237 599 182 573 167 542C139 532 114 501 116 459C113 426 130 398 151 388Z" fill="url(#santa-portrait-beard-fold)"/>
+      <path d="M480 382C511 411 514 462 487 483C468 501 443 509 415 509C377 508 376 543 396 558C421 579 453 553 471 541C499 533 521 508 524 477C526 435 505 397 480 382Z" fill="url(#santa-portrait-beard-fold)"/>
+      <path d="M185 424C174 455 195 483 239 486C275 486 301 497 314 521C296 504 274 509 241 509C201 509 178 487 174 459C172 446 176 434 185 424Z" fill="#FFFAF1" opacity=".63"/>
+      <path d="M452 426C470 458 450 481 405 485C372 489 349 500 332 524C356 507 374 511 406 508C448 505 468 478 466 451C465 441 460 431 452 426Z" fill="#FFFAF1" opacity=".56"/>
+      <path d="M234 552C255 576 281 580 304 562C320 548 333 546 345 556C334 554 328 564 316 579C293 607 255 588 234 552Z" fill="#FFF8EF" opacity=".75"/>
+      <path d="M336 570C349 551 363 546 380 551C398 559 420 551 431 539C425 561 400 575 377 569C359 564 352 572 347 584C341 601 319 608 303 603C319 601 329 588 336 570Z" fill="#FBF4ED" opacity=".69"/>
+      <path d="M153 434C146 458 158 482 174 496M189 516C212 535 237 533 255 534C268 535 279 544 281 552M473 443C480 462 470 480 456 491M450 514C434 530 416 532 399 532M276 566C294 562 306 545 314 538M322 593C337 589 342 577 349 571" fill="none" stroke="#AFA5A9" stroke-opacity=".32" stroke-width="2.55" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="santa-portrait-expression">
+    <path d="M208 301C222 289 240 284 259 288C267 290 274 295 278 301C281 307 274 311 266 308C249 301 229 305 216 309C209 311 204 307 208 301Z" fill="url(#santa-portrait-moustache)" stroke="#D6C8BC" stroke-width="1.05"/>
+    <path d="M346 300C355 288 373 285 387 288C398 290 412 294 418 301C423 307 416 311 408 308C394 304 374 302 358 308C351 311 342 307 346 300Z" fill="url(#santa-portrait-moustache)" stroke="#D6C8BC" stroke-width="1.05"/>
+    <path d="M223 332C234 321 252 319 267 331C255 342 234 343 223 332ZM354 332C368 320 387 320 401 332C388 343 368 343 354 332Z" fill="#FFEEE0"/>
+    <ellipse cx="245" cy="332" rx="7.7" ry="8.7" fill="#78513E"/>
+    <ellipse cx="377" cy="332" rx="7.7" ry="8.7" fill="#78513E"/>
+    <ellipse cx="245.3" cy="332" rx="4.5" ry="6" fill="#39282A"/>
+    <ellipse cx="377.3" cy="332" rx="4.5" ry="6" fill="#39282A"/>
+    <circle cx="247.8" cy="329.6" r="2.14" fill="#FFF5E8"/>
+    <circle cx="379.8" cy="329.6" r="2.14" fill="#FFF5E8"/>
+    <path d="M222 332C234 320 253 319 267 331M354 332C368 320 387 320 401 332" fill="none" stroke="#764A3E" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M225 344Q233 349 241 347M385 347Q395 348 400 343" fill="none" stroke="#B67869" stroke-width="1.8" stroke-opacity=".58" stroke-linecap="round"/>
+
+    <g id="santa-portrait-glasses" fill="none" stroke-linecap="round">
+      <path d="M206 327L174 315M415 327L446 316" stroke="#956653" stroke-opacity=".73" stroke-width="3.1"/>
+      <path d="M281 329C291 316 305 315 312 318C321 314 337 318 343 329" stroke="url(#santa-portrait-frame)" stroke-width="3.5"/>
+      <ellipse cx="242" cy="334" rx="41" ry="28" transform="rotate(5 242 334)" stroke="url(#santa-portrait-frame)" stroke-width="3.1"/>
+      <ellipse cx="381" cy="334" rx="41" ry="28" transform="rotate(-5 381 334)" stroke="url(#santa-portrait-frame)" stroke-width="3.1"/>
+      <path d="M208 326C212 317 227 310 240 310M389 310C406 311 416 317 419 326" stroke="#FFE7AA" stroke-opacity=".65" stroke-width="1.15"/>
+    </g>
+
+    <use href="#santa-portrait-mouth-outline" fill="#683239"/>
+    <g clip-path="url(#santa-portrait-mouth-clip)">
+      <path d="M260 403C278 398 330 396 350 402C349 411 339 417 329 417H283C271 415 264 412 260 403Z" fill="#FFF2E3"/>
+      <path d="M280 439C286 427 302 425 314 428C322 424 335 429 337 439C322 448 298 450 280 439Z" fill="#C66F75"/>
+      <path d="M299 432Q307 430 316 432" fill="none" opacity=".52" stroke="#DE9893" stroke-width="1.75" stroke-linecap="round"/>
+    </g>
+
+    <path d="M309 378C289 370 270 376 251 387C232 398 209 402 190 390C195 406 209 419 229 421C261 425 280 411 302 410C310 408 315 393 309 378Z" fill="url(#santa-portrait-moustache)" stroke="#D9CBC7" stroke-width="1.38"/>
+    <path d="M312 378C334 371 350 376 371 389C389 400 413 401 434 390C428 408 414 420 392 423C365 427 343 412 321 409C311 407 306 392 312 378Z" fill="url(#santa-portrait-moustache)" stroke="#D9CBC7" stroke-width="1.38"/>
+    <path d="M201 400C219 414 247 408 266 396C281 387 294 386 303 387M425 400C406 413 381 408 360 397C345 390 332 385 323 387" fill="none" stroke="#FEFCF3" stroke-width="2.85" stroke-opacity=".86" stroke-linecap="round"/>
+
+    <path d="M293 338C301 325 320 326 327 338C332 346 344 351 341 364C337 377 323 381 308 379C292 379 278 373 279 362C279 351 287 347 293 338Z" fill="url(#santa-portrait-nose-skin)" stroke="#CD8D78" stroke-width="1.38"/>
+    <path d="M295 350C298 341 306 337 314 338" fill="none" stroke="#FFE6CA" stroke-opacity=".62" stroke-width="3.1" stroke-linecap="round"/>
+    <path d="M286 370Q291 372 296 371M326 372Q331 372 335 368" fill="none" stroke="#B7756A" stroke-width="1.5" stroke-opacity=".57" stroke-linecap="round"/>
+  </g>
+
+  <g id="santa-portrait-hat">
+    <use href="#santa-portrait-cap-outline" fill="url(#santa-portrait-cap-red)" stroke="#882C3B" stroke-width="1.6" stroke-linejoin="round"/>
+    <g clip-path="url(#santa-portrait-cap-clip)">
+      <path d="M300 53C352 46 414 83 445 123C472 159 498 169 548 182L563 225H415C422 193 420 160 399 134C374 104 337 85 300 53Z" fill="url(#santa-portrait-cap-fold)"/>
+      <path d="M150 238C177 216 213 205 258 204C310 202 355 186 393 193C431 199 452 217 465 241C390 274 214 278 151 256Z" fill="#7D233A" opacity=".38"/>
+      <path d="M170 183C189 135 218 93 259 71C298 49 335 43 367 52C341 59 316 68 282 81C236 99 201 140 183 185C180 194 170 192 170 183Z" fill="url(#santa-portrait-cap-light)"/>
+      <path d="M383 64C414 80 434 105 444 140M260 176C287 157 327 159 355 172M461 123C483 142 503 158 528 168" fill="none" stroke="#5F1D37" stroke-opacity=".3" stroke-width="3.15" stroke-linecap="round"/>
+      <path d="M205 119C227 94 255 75 275 69M249 137C277 114 304 102 333 101M462 118C481 136 506 157 529 166" fill="none" stroke="#F98D7C" stroke-opacity=".46" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+    <path d="M531 151C541 145 550 149 556 155C567 153 576 162 577 171C587 180 586 192 580 199C580 210 570 220 560 220C552 229 540 228 532 222C521 224 511 218 509 209C500 205 496 195 499 187C494 178 502 166 509 163C513 154 522 149 531 151Z" fill="url(#santa-portrait-pom-fur)" stroke="#D2C9C4" stroke-width="1.4"/>
+    <path d="M510 179C510 170 521 160 533 159C530 163 527 170 531 174C519 170 515 174 510 179ZM544 154C549 155 553 159 554 163C547 160 542 161 538 165Z" fill="#FFFDF4" opacity=".8"/>
+    <path d="M552 215C561 211 565 206 565 197C569 199 572 198 576 193C574 208 567 216 552 215Z" fill="#BEB2B4" opacity=".27"/>
+    <use href="#santa-portrait-trim-outline" fill="url(#santa-portrait-trim-fur)" stroke="#D8CDC3" stroke-width="1.55" stroke-linejoin="round"/>
+    <g clip-path="url(#santa-portrait-trim-clip)">
+      <path d="M124 245C145 264 167 259 201 258C239 257 269 270 313 264C355 257 387 255 418 262C445 267 463 266 483 251L487 290H119Z" fill="#BDB5B9" opacity=".17"/>
+      <path d="M134 237C155 210 185 207 220 212C240 213 257 218 278 214C320 206 352 200 388 201C426 200 456 208 466 226C429 210 402 214 373 215C334 216 311 231 283 228C238 224 201 216 169 225C154 229 143 236 134 237Z" fill="#FFFCF4" opacity=".73"/>
+      <path d="M157 215Q171 211 187 211M196 219Q211 218 227 220M339 203Q353 201 368 202M396 209Q412 208 427 213M450 226Q460 230 464 238M135 252Q140 260 151 264" fill="none" stroke="#E0D4CA" stroke-width="2.15" stroke-opacity=".56" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
