@@ -293,14 +293,3 @@ a.christmas-store-nav__tool:hover {
   background: url("assets/header/christmas-tree.svg") center / contain no-repeat;
   scale: -1 1;
 }
-
-@media (hover: hover) {
-  .christmas-campaign-nav__link[aria-current="location"]:hover {
-    padding-inline: calc(40 * var(--px));
-  }
-
-  .christmas-campaign-nav__link[aria-current="location"]:hover::before,
-  .christmas-campaign-nav__link[aria-current="location"]:hover::after {
-    content: none;
-  }
-}
